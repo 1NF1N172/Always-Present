@@ -1,8 +1,8 @@
 
 
-# presence
+# Always-Present
 
-**Keep your Windows PC awake — only when you're away.**
+**Keep your Windows PC awake - only when you're away.**
 
 Native PowerShell · Zero dependencies · One command to run
 
@@ -30,11 +30,9 @@ Native PowerShell · Zero dependencies · One command to run
 
 ## ✨ What is this?
 
-**presence** is a lightweight Windows utility that simulates mouse or keyboard activity when you've been idle — so your PC stays awake on Teams, Slack, remote desktop, or anywhere that tracks activity.
+**Always-Present(presence)** is a lightweight Windows utility that simulates mouse or keyboard activity when you've been idle — so your PC stays awake on Teams, Slack, remote desktop, or anywhere that tracks activity.
 
 It does **nothing** while you're actively using your computer. When you step away, it kicks in automatically.
-
-> Inspired by the excellent [keep-presence](https://github.com/carrot69/keep-presence) project — rebuilt from the ground up for Windows with native APIs.
 
 ---
 
@@ -43,14 +41,13 @@ It does **nothing** while you're actively using your computer. When you step awa
 ## 🚀 Why presence?
 
 
-|                      | [keep-presence](https://github.com/carrot69/keep-presence) | **presence**                          |
-| -------------------- | ---------------------------------------------------------- | ------------------------------------- |
-| **Platform**         | Linux (Python)                                             | Windows (PowerShell)                  |
-| **Dependencies**     | Python + pynput                                            | None — built into Windows             |
-| **Idle detection**   | Mouse position only                                        | `GetLastInputInfo` (mouse + keyboard) |
-| **Sleep prevention** | ❌                                                          | ✅ `SetThreadExecutionState`           |
-| **Install**          | `pip install`                                              | Clone & run                           |
-| **Run at startup**   | Manual setup                                               | `.\startup.ps1`                       |
+|                      | **presence**                          |
+| -------------------- | ---------------------------------------
+| **Platform**         | Windows (PowerShell)                  |
+| **Dependencies**     | None — built into Windows             |
+| **Idle detection**   | `GetLastInputInfo` (mouse + keyboard) |
+| **Install**          | Clone & run                           |
+| **Run at startup**   |  `.\startup.ps1`                      |
 
 
 ---
